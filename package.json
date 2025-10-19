@@ -1,0 +1,23 @@
+{
+  "name": "simple-nodejs-api",
+  "version": "1.0.0",
+  "description": "my first api whit nodejs",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "davidleonardo220@gmail.com"
+  },
+  "keywords": [
+    "node",
+    "js"
+  ],
+  "author": "David",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
